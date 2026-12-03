@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-aura",
+  "version": "1.0.0",
+  "description": "Katalog Merchandise K-Pop",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "devDependencies": {
+    "parcel": "^2.0.0"
+  }
+}

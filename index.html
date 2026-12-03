@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Seoulmate Store, katalog merchandise K-Pop">
+    <title>Seoulmate Store | K-Pop Merchandise</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">seoulmate<span>.</span></a>
+            <a href="#products" class="nav-link">Our Products ↗</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO / PROFIL USAHA -->
+        <section class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">YOUR LITTLE K-POP STORE</p>
+                <h1>Everything you love,<br><span>in one place.</span></h1>
+                <p class="description">
+                    Seoulmate Store adalah toko merchandise K-Pop
+                    yang menyediakan berbagai produk menarik untuk
+                    para penggemar Korea, mulai dari album, photocard,
+                    hingga aksesori lucu.
+                </p>
+                <a href="#products" class="button">Explore Products</a>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="decoration-circle">♡</div>
+                <p>Made for every K-Pop fan</p>
+            </div>
+        </section>
+
+        <!-- PROFIL SINGKAT -->
+        <section class="about">
+            <div>
+                <p class="eyebrow">ABOUT OUR STORE</p>
+                <h2>A little store for<br>K-Pop lovers.</h2>
+            </div>
+            <p>
+                Kami hadir untuk menyediakan merchandise K-Pop
+                dengan pilihan produk yang menarik dan harga
+                yang ramah. Temukan koleksi favoritmu bersama
+                Seoulmate Store!
+            </p>
+        </section>
+
+        <!-- KATALOG PRODUK -->
+        <section class="products" id="products">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">OUR COLLECTION</p>
+                    <h2>Featured Products</h2>
+                    <p class="section-description">
+                        Find your favorite K-Pop merchandise.
+                    </p>
+                </div>
+                <span class="product-count">04 PRODUCTS</span>
+            </div>
+
+            <!-- FILTER KATEGORI -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">
+                    All Products
+                </button>
+                <button class="filter-btn" data-category="album">
+                    Album
+                </button>
+                <button class="filter-btn" data-category="photocard">
+                    Photocard
+                </button>
+                <button class="filter-btn" data-category="accessories">
+                    Accessories
+                </button>
+            </div>
+
+            <!-- DAFTAR PRODUK -->
+            <div class="product-grid">
+
+                <article class="product-card" data-category="album">
+                    <div class="product-image">
+                        <img
+                            src="./assets/album.jpg" 
+                            alt="Album LNGSHOT">
+                        
+                        <span class="product-label">ALBUM</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Music Collection</p>
+                        <h3>K-Pop Album</h3>
+                        <p class="price">Rp250.000</p>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="photocard">
+                    <div class="product-image">
+                        <img
+                            src="./assets/photocard.jpg" 
+                            alt="Photocard">
+                        >
+                        <span class="product-label">PHOTOCARD</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Collectible</p>
+                        <h3>Photocard Set</h3>
+                        <p class="price">Rp35.000</p>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img
+                            src="./assets/acrylic.jpg"
+                            alt="Acrylic BTS">
+                        
+                        <span class="product-label">ACCESSORIES</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Fan Accessories</p>
+                        <h3>Acrylic Keychain</h3>
+                        <p class="price">Rp25.000</p>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img
+                            src="./assets/Sticker set.jpg" 
+                            alt="Sticker Set">
+                        <span class="product-label">ACCESSORIES</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Fan Collection</p>
+                        <h3>K-Pop Sticker Pack</h3>
+                        <p class="price">Rp15.000</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="empty-message" class="empty-message" hidden>
+                Produk tidak ditemukan.
+            </p>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <a href="#" class="logo">seoulmate<span>.</span></a>
+            <p>Your favorite K-Pop merchandise store.</p>
+            <p class="copyright">
+                © <span id="year"></span> Seoulmate Store.
+                All rights reserved.
+            </p>
+        </footer>
+    </main>
+
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
