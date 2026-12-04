@@ -1,0 +1,2 @@
+let e=document.querySelectorAll(".filter-btn"),t=document.querySelectorAll(".product-card"),a=document.getElementById("empty-message");e.forEach(d=>{d.addEventListener("click",()=>{let l=d.dataset.category;e.forEach(e=>{e.classList.remove("active")}),d.classList.add("active");let c=0;t.forEach(e=>{let t=e.dataset.category;"all"===l||l===t?(e.hidden=!1,c++):e.hidden=!0}),a.hidden=0!==c})}),document.getElementById("year").textContent=new Date().getFullYear();
+//# sourceMappingURL=portofolio_aura.95fb28c4.js.map
