@@ -4,7 +4,7 @@
   "description": "Katalog Merchandise K-Pop",
   "scripts": {
     "start": "parcel index.html",
-    "build": "parcel build index.html"
+    "build": "node ./node_modules/parcel/lib/bin.js build index.html"
   },
   "devDependencies": {
     "parcel": "^2.0.0"
